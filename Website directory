@@ -1,0 +1,37 @@
+/
+├── index.html
+├── netlify.toml
+├── package.json
+├── package-lock.json
+├── postcss.config.js
+├── tailwind.config.js
+├── vite.config.js
+├── design-system.md
+└── src/
+    ├── App.jsx
+    ├── data.js
+    ├── index.css
+    ├── main.jsx
+    ├── assets/
+    │   ├── arrow-right.svg
+    │   ├── contract-check.svg
+    │   ├── learn-more-arrow.svg
+    │   ├── payouts-without-paperwork.svg
+    │   ├── protection-mark.svg
+    │   ├── protection-you-can-verify.svg
+    │   ├── rainfall-icon.svg
+    │   ├── real-events-independent-data.svg
+    │   └── transparent-policy-icon.svg
+    ├── components/
+    │   ├── CategoryTile.jsx
+    │   ├── Footer.jsx
+    │   ├── ItemCard.jsx
+    │   ├── Navbar.jsx
+    │   └── PerilIcon.jsx
+    ├── context/
+    │   └── PolicyContext.jsx
+    └── pages/
+        ├── Category.jsx
+        ├── Home.jsx
+        ├── ItemDetail.jsx
+        └── Sell.jsx
